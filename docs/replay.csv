@@ -1,0 +1,325 @@
+﻿run,public_survey_key,year,issue,category,expected_team,checked_team,input_rating,checked_rating,duplicate_rating_blocked,low_score_reopen_tested
+1,10013817-00066663,2023,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+1,10042128-00105014,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10047005-00137689,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+1,10104499-00136033,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10199697-00066671,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+1,10272270-00095015,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+1,10291881-00125643,2023,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+1,10345565-00083049,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10349825-00048280,2023,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10368812-00109164,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10370203-00136050,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10371869-00089330,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10016764-00082990,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10070839-00101676,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10076351-00145866,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10079159-00133810,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10161450-00099793,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10163080-00082610,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10174355-00110343,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10228181-00078755,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10266844-00073197,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10269442-00080086,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10307357-00148826,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10323687-00086264,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10036430-00127392,2023,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10348650-00152277,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10459000-00088023,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10465019-00061656,2023,Water Leak,Water & plumbing,Water services,Water services,3,3,yes,not applicable
+1,10530867-00138188,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10630607-00063141,2023,Water Leak,Water & plumbing,Water services,Water services,2,2,yes,yes
+1,10637554-00078349,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10654963-00119278,2023,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10669948-00088971,2023,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10706165-00056843,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10799067-00074573,2023,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10901917-00136606,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10053294-00227023,2024,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10079885-00226088,2024,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10091988-00234154,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10133958-00222310,2024,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+1,10213776-00198766,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10247805-00164466,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10293638-00220048,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10315805-00198746,2024,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+1,10317689-00164926,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10337889-00194156,2024,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+1,10350919-00178578,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10357744-00190931,2024,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+1,10033623-00295622,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10055099-00215695,2024,Dirty Condition,Cleaning,Waste services,Waste services,3,3,yes,not applicable
+1,10068623-00230977,2024,Dirty Condition,Cleaning,Waste services,Waste services,2,2,yes,yes
+1,10076684-00187140,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10090014-00285398,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10094575-00268797,2024,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10172987-00246110,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10201654-00239616,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10218174-00258563,2024,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10253760-00169358,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10264903-00173390,2024,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+1,10276020-00181949,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10017299-00240777,2024,Water Leak,Water & plumbing,Water services,Water services,2,2,yes,yes
+1,10021710-00278288,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10088144-00155882,2024,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10089676-00258325,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10100668-00296676,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10126118-00154007,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10222802-00197405,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10238645-00202927,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10293347-00179559,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10312351-00182752,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10334023-00162510,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10347154-00239439,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10125732-00442271,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10162938-00384461,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+1,10261358-00332086,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+1,10279227-00326654,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10337333-00441902,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+1,10417199-00343215,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10463120-00302522,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10468096-00454865,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10506309-00401106,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+1,10563895-00367625,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10567631-00339589,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+1,10599061-00417161,2025,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+1,10037289-00442234,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10064706-00384331,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10067711-00379930,2025,Dirty Condition,Cleaning,Waste services,Waste services,2,2,yes,yes
+1,10082072-00369903,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+1,10140994-00348571,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10142814-00308692,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10146729-00305295,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10237121-00423618,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+1,10239859-00337712,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10266629-00307123,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+1,10278848-00428576,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+1,10281365-00434228,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+1,10047935-00338619,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10048607-00435027,2025,Water Leak,Water & plumbing,Water services,Water services,3,3,yes,not applicable
+1,10062816-00301920,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10237017-00331263,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10345173-00303459,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10429980-00321630,2025,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10466635-00401369,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+1,10496247-00368471,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10513936-00353164,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10702081-00328835,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+1,10863293-00396340,2025,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+1,10891160-00419445,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10013817-00066663,2023,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+2,10042128-00105014,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10047005-00137689,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+2,10104499-00136033,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10199697-00066671,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+2,10272270-00095015,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+2,10291881-00125643,2023,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+2,10345565-00083049,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10349825-00048280,2023,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10368812-00109164,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10370203-00136050,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10371869-00089330,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10016764-00082990,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10070839-00101676,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10076351-00145866,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10079159-00133810,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10161450-00099793,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10163080-00082610,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10174355-00110343,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10228181-00078755,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10266844-00073197,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10269442-00080086,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10307357-00148826,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10323687-00086264,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10036430-00127392,2023,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10348650-00152277,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10459000-00088023,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10465019-00061656,2023,Water Leak,Water & plumbing,Water services,Water services,3,3,yes,not applicable
+2,10530867-00138188,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10630607-00063141,2023,Water Leak,Water & plumbing,Water services,Water services,2,2,yes,yes
+2,10637554-00078349,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10654963-00119278,2023,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10669948-00088971,2023,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10706165-00056843,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10799067-00074573,2023,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10901917-00136606,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10053294-00227023,2024,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10079885-00226088,2024,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10091988-00234154,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10133958-00222310,2024,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+2,10213776-00198766,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10247805-00164466,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10293638-00220048,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10315805-00198746,2024,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+2,10317689-00164926,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10337889-00194156,2024,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+2,10350919-00178578,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10357744-00190931,2024,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+2,10033623-00295622,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10055099-00215695,2024,Dirty Condition,Cleaning,Waste services,Waste services,3,3,yes,not applicable
+2,10068623-00230977,2024,Dirty Condition,Cleaning,Waste services,Waste services,2,2,yes,yes
+2,10076684-00187140,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10090014-00285398,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10094575-00268797,2024,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10172987-00246110,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10201654-00239616,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10218174-00258563,2024,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10253760-00169358,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10264903-00173390,2024,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+2,10276020-00181949,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10017299-00240777,2024,Water Leak,Water & plumbing,Water services,Water services,2,2,yes,yes
+2,10021710-00278288,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10088144-00155882,2024,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10089676-00258325,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10100668-00296676,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10126118-00154007,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10222802-00197405,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10238645-00202927,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10293347-00179559,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10312351-00182752,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10334023-00162510,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10347154-00239439,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10125732-00442271,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10162938-00384461,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+2,10261358-00332086,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+2,10279227-00326654,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10337333-00441902,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+2,10417199-00343215,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10463120-00302522,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10468096-00454865,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10506309-00401106,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+2,10563895-00367625,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10567631-00339589,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+2,10599061-00417161,2025,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+2,10037289-00442234,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10064706-00384331,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10067711-00379930,2025,Dirty Condition,Cleaning,Waste services,Waste services,2,2,yes,yes
+2,10082072-00369903,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+2,10140994-00348571,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10142814-00308692,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10146729-00305295,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10237121-00423618,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+2,10239859-00337712,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10266629-00307123,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+2,10278848-00428576,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+2,10281365-00434228,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+2,10047935-00338619,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10048607-00435027,2025,Water Leak,Water & plumbing,Water services,Water services,3,3,yes,not applicable
+2,10062816-00301920,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10237017-00331263,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10345173-00303459,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10429980-00321630,2025,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10466635-00401369,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+2,10496247-00368471,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10513936-00353164,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10702081-00328835,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+2,10863293-00396340,2025,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+2,10891160-00419445,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10013817-00066663,2023,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+3,10042128-00105014,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10047005-00137689,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+3,10104499-00136033,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10199697-00066671,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+3,10272270-00095015,2023,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+3,10291881-00125643,2023,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+3,10345565-00083049,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10349825-00048280,2023,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10368812-00109164,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10370203-00136050,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10371869-00089330,2023,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10016764-00082990,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10070839-00101676,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10076351-00145866,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10079159-00133810,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10161450-00099793,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10163080-00082610,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10174355-00110343,2023,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10228181-00078755,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10266844-00073197,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10269442-00080086,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10307357-00148826,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10323687-00086264,2023,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10036430-00127392,2023,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10348650-00152277,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10459000-00088023,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10465019-00061656,2023,Water Leak,Water & plumbing,Water services,Water services,3,3,yes,not applicable
+3,10530867-00138188,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10630607-00063141,2023,Water Leak,Water & plumbing,Water services,Water services,2,2,yes,yes
+3,10637554-00078349,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10654963-00119278,2023,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10669948-00088971,2023,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10706165-00056843,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10799067-00074573,2023,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10901917-00136606,2023,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10053294-00227023,2024,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10079885-00226088,2024,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10091988-00234154,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10133958-00222310,2024,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+3,10213776-00198766,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10247805-00164466,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10293638-00220048,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10315805-00198746,2024,Street Condition,Roads & paths,Public works,Public works,4,4,yes,not applicable
+3,10317689-00164926,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10337889-00194156,2024,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+3,10350919-00178578,2024,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10357744-00190931,2024,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+3,10033623-00295622,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10055099-00215695,2024,Dirty Condition,Cleaning,Waste services,Waste services,3,3,yes,not applicable
+3,10068623-00230977,2024,Dirty Condition,Cleaning,Waste services,Waste services,2,2,yes,yes
+3,10076684-00187140,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10090014-00285398,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10094575-00268797,2024,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10172987-00246110,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10201654-00239616,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10218174-00258563,2024,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10253760-00169358,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10264903-00173390,2024,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+3,10276020-00181949,2024,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10017299-00240777,2024,Water Leak,Water & plumbing,Water services,Water services,2,2,yes,yes
+3,10021710-00278288,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10088144-00155882,2024,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10089676-00258325,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10100668-00296676,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10126118-00154007,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10222802-00197405,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10238645-00202927,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10293347-00179559,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10312351-00182752,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10334023-00162510,2024,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10347154-00239439,2024,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10125732-00442271,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10162938-00384461,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+3,10261358-00332086,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+3,10279227-00326654,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10337333-00441902,2025,Street Condition,Roads & paths,Public works,Public works,2,2,yes,yes
+3,10417199-00343215,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10463120-00302522,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10468096-00454865,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10506309-00401106,2025,Street Condition,Roads & paths,Public works,Public works,5,5,yes,not applicable
+3,10563895-00367625,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10567631-00339589,2025,Street Condition,Roads & paths,Public works,Public works,1,1,yes,yes
+3,10599061-00417161,2025,Street Condition,Roads & paths,Public works,Public works,3,3,yes,not applicable
+3,10037289-00442234,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10064706-00384331,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10067711-00379930,2025,Dirty Condition,Cleaning,Waste services,Waste services,2,2,yes,yes
+3,10082072-00369903,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+3,10140994-00348571,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10142814-00308692,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10146729-00305295,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10237121-00423618,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+3,10239859-00337712,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10266629-00307123,2025,Dirty Condition,Cleaning,Waste services,Waste services,4,4,yes,not applicable
+3,10278848-00428576,2025,Dirty Condition,Cleaning,Waste services,Waste services,5,5,yes,not applicable
+3,10281365-00434228,2025,Dirty Condition,Cleaning,Waste services,Waste services,1,1,yes,yes
+3,10047935-00338619,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10048607-00435027,2025,Water Leak,Water & plumbing,Water services,Water services,3,3,yes,not applicable
+3,10062816-00301920,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10237017-00331263,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10345173-00303459,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10429980-00321630,2025,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10466635-00401369,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes
+3,10496247-00368471,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10513936-00353164,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10702081-00328835,2025,Water Leak,Water & plumbing,Water services,Water services,4,4,yes,not applicable
+3,10863293-00396340,2025,Water Leak,Water & plumbing,Water services,Water services,5,5,yes,not applicable
+3,10891160-00419445,2025,Water Leak,Water & plumbing,Water services,Water services,1,1,yes,yes

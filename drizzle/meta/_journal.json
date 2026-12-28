@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798187057105,
+      "tag": "0000_nebulous_harry_osborn",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798188107696,
+      "tag": "0001_chubby_black_knight",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798268706805,
+      "tag": "0002_magenta_juggernaut",
+      "breakpoints": true
+    }
+  ]
+}
